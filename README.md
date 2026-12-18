@@ -12,7 +12,7 @@ My work tends to sit at the boundary between an AI model and the real system it 
 
 ## Selected work
 
-### [J-post]([https://github.com/NeuralDrifter/dosbox-x-Agent86](https://github.com/NeuralDrifter/J-post))
+### [J-post](https://github.com/NeuralDrifter/J-post)
 
 J-POST (Job Prep, Optimization, Search, Tracker) is a desktop job-search tracker: a dark "mission control" pipeline board, a detail page per application, and a Discover page that searches several job boards at once. Built with Wails (Go backend + React/TypeScript frontend). Everything is stored locally.
 
