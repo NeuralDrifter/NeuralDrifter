@@ -12,9 +12,9 @@ My work tends to sit at the boundary between an AI model and the real system it 
 
 ## Selected work
 
-### [DOSBox-X Agent86](https://github.com/NeuralDrifter/dosbox-x-Agent86)
+### [J-post]([https://github.com/NeuralDrifter/dosbox-x-Agent86](https://github.com/NeuralDrifter/J-post))
 
-An Agent86-focused DOSBox-X fork that gives MCP-capable agents a controlled path into an authentic emulated DOS environment. Its loopback-only `CTTY BRIDGE` supports serialized DOS commands, bounded CP437 file writes, and console release, with integrations for Codex, Claude Code, and Gemini.
+J-POST (Job Prep, Optimization, Search, Tracker) is a desktop job-search tracker: a dark "mission control" pipeline board, a detail page per application, and a Discover page that searches several job boards at once. Built with Wails (Go backend + React/TypeScript frontend). Everything is stored locally.
 
 `C` · `C++` · `Python` · `MCP` · `MS-DOS`
 
