@@ -16,11 +16,16 @@ My work tends to sit at the boundary between an AI model and the real system it 
 
 J-POST (Job Prep, Optimization, Search, Tracker) is a desktop job-search tracker: a dark "mission control" pipeline board, a detail page per application, and a Discover page that searches several job boards at once. Built with Wails (Go backend + React/TypeScript frontend). Everything is stored locally.
 
-`C` · `C++` · `Python` · `MCP` · `MS-DOS`
+`Typescript` · `Go` 
 
 ### [StandardIssue](https://github.com/NeuralDrifter/StandardIssue)
 
 A Tauri desktop application for browsing, enriching, and downloading the Standard Ebooks catalog. It works from the project's published GitHub sources, combines repository data with OPF metadata and covers, and can build EPUBs locally with cancellable concurrent jobs.
+
+`Rust` · `Tauri` · `Tokio` · `JavaScript`
+
+### [StandardIssue-Advanced](https://github.com/NeuralDrifter/StandardIssue-Advanced)
+The Advanced edition of StandardIssue: everything in the simple edition plus a built-in EPUB reader
 
 `Rust` · `Tauri` · `Tokio` · `JavaScript`
 
@@ -30,7 +35,7 @@ A browser-based game creation system for retro first-person shooters. Build grid
 
 The editor runs at https://neuraldrifter.github.io/Retro_FPS_GCS/.
 
-`Rust` · `Ratatui` · `Tokio`
+`Typescript`
 
 ### [RAG Narock](https://github.com/NeuralDrifter/rag-narock)
 
@@ -38,11 +43,6 @@ A local-first retrieval system for technical books, documents, and source code. 
 
 `Python` · `SQLite` · `FAISS` · `MCP`
 
-### Prism Relay · private project
-
-A Go MCP server for querying and comparing responses across multiple language-model providers. It packages provider routing, operating-system keychain integration, and root-confined codebase bundles into a single binary for use from AI coding assistants.
-
-`Go` · `MCP` · `Multi-provider LLMs`
 
 ## How I build
 
