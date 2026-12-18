@@ -24,9 +24,11 @@ A Tauri desktop application for browsing, enriching, and downloading the Standar
 
 `Rust` · `Tauri` · `Tokio` · `JavaScript`
 
-### [Foreman CLI](https://github.com/NeuralDrifter/foreman-cli)
+### [Retro_FPS_GCS](https://github.com/NeuralDrifter/Retro_FPS_GCS)
 
-A Windows terminal workspace for agent-assisted coding with an integrated editor and explicit tool controls. It combines workspace-confined file operations, selectable shell policies, read-only delegated agents, and reviewed remote skills in one TUI.
+A browser-based game creation system for retro first-person shooters. Build grid-based levels in a 2D and 3D editor, wire up doors, keys, lifts and triggers without code, play-test in the same window, and export the result as a playable web game.
+
+The editor runs at https://neuraldrifter.github.io/Retro_FPS_GCS/.
 
 `Rust` · `Ratatui` · `Tokio`
 
